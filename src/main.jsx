@@ -64,7 +64,7 @@ function App() {
             <p>Поможем сориентироваться в аптечном ассортименте, подобрать уход и забрать заказ в удобное время.</p>
             <div className="hero-actions">
               <BookButton onClick={() => open()} />
-              <a href="#services" className="button button-quiet">Выбрать услугу</a>
+              <a href="#services" className="button button-quiet">Услуги и цены</a>
             </div>
           </div>
           <div className="hero-photo">
